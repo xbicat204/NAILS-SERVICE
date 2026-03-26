@@ -1,0 +1,413 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "123456",
+      "role": "admin",
+      "status": "active",
+      "phone": "0905000001"
+    },
+    {
+      "id": 2,
+      "name": "Lan Nguyen",
+      "email": "user@example.com",
+      "password": "123456",
+      "role": "user",
+      "status": "active",
+      "phone": "0905000002"
+    },
+    {
+      "id": 3,
+      "name": "Mai Tran",
+      "email": "mai@example.com",
+      "password": "123456",
+      "role": "user",
+      "status": "inactive",
+      "phone": "0905000003"
+    }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "name": "Pink Beauty Hub Hai Chau",
+      "area": "Hai Chau",
+      "address": "23 Duy Tan, Hai Chau, Da Nang",
+      "priceFrom": 150000,
+      "description": "Salon trung tam voi nhieu mau nail hien dai va khong gian nhe nhang.",
+      "homeService": true,
+      "lat": 16.0516,
+      "lng": 108.2205
+    },
+    {
+      "id": 2,
+      "name": "Pink Beauty Hub Son Tra",
+      "area": "Son Tra",
+      "address": "53 Hoang Bich Son, Son Tra, Da Nang",
+      "priceFrom": 180000,
+      "description": "Chi nhanh gan bien, phu hop cho khach du lich va khach dia phuong.",
+      "homeService": true,
+      "lat": 16.0783,
+      "lng": 108.2345
+    },
+    {
+      "id": 3,
+      "name": "Pink Beauty Hub Ngu Hanh Son",
+      "area": "Ngu Hanh Son",
+      "address": "114 Chau Thi Vinh Te, Ngu Hanh Son, Da Nang",
+      "priceFrom": 200000,
+      "description": "Diem hen yeu thich voi combo nail va cham soc tai nha.",
+      "homeService": true,
+      "lat": 16.0395,
+      "lng": 108.2412
+    },
+    {
+      "id": 4,
+      "name": "Pink Beauty Hub Cam Le",
+      "area": "Cam Le",
+      "address": "20 Quang Trung, Cam Le, Da Nang",
+      "priceFrom": 150000,
+      "description": "Chi nhanh phuc vu nhanh, gia phu hop cho khach dat lich trong ngay.",
+      "homeService": false,
+      "lat": 16.0111,
+      "lng": 108.2055
+    },
+    {
+      "id": 5,
+      "name": "Pink Beauty Hub Thanh Khe",
+      "area": "Thanh Khe",
+      "address": "20 Dong Da, Thanh Khe, Da Nang",
+      "priceFrom": 170000,
+      "description": "Phong cach hien dai, phu hop khach muon lam gel va ve nail.",
+      "homeService": true,
+      "lat": 16.0726,
+      "lng": 108.2048
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "locationId": 1,
+      "name": "Nhat da - Son gel",
+      "price": 150000,
+      "duration": "30 phut",
+      "category": "Nail Care"
+    },
+    {
+      "id": 2,
+      "locationId": 1,
+      "name": "Mong up - Mong bot - Mong gel",
+      "price": 250000,
+      "duration": "45 phut",
+      "category": "Nail Art"
+    },
+    {
+      "id": 3,
+      "locationId": 1,
+      "name": "Thao mong - Pha son",
+      "price": 100000,
+      "duration": "20 phut",
+      "category": "Remove"
+    },
+    {
+      "id": 4,
+      "locationId": 2,
+      "name": "Nhat da - Son gel",
+      "price": 160000,
+      "duration": "30 phut",
+      "category": "Nail Care"
+    },
+    {
+      "id": 5,
+      "locationId": 2,
+      "name": "Ve nail phong cach Han",
+      "price": 280000,
+      "duration": "60 phut",
+      "category": "Nail Art"
+    },
+    {
+      "id": 6,
+      "locationId": 2,
+      "name": "Combo cham soc mong tay",
+      "price": 220000,
+      "duration": "50 phut",
+      "category": "Combo"
+    },
+    {
+      "id": 7,
+      "locationId": 3,
+      "name": "Son gel premium",
+      "price": 190000,
+      "duration": "35 phut",
+      "category": "Nail Care"
+    },
+    {
+      "id": 8,
+      "locationId": 3,
+      "name": "Massage va nail spa",
+      "price": 320000,
+      "duration": "70 phut",
+      "category": "Spa"
+    },
+    {
+      "id": 9,
+      "locationId": 3,
+      "name": "Ve ombre",
+      "price": 260000,
+      "duration": "55 phut",
+      "category": "Nail Art"
+    },
+    {
+      "id": 10,
+      "locationId": 4,
+      "name": "Son gel co ban",
+      "price": 150000,
+      "duration": "30 phut",
+      "category": "Nail Care"
+    },
+    {
+      "id": 11,
+      "locationId": 4,
+      "name": "Cham soc mong chan",
+      "price": 180000,
+      "duration": "40 phut",
+      "category": "Pedicure"
+    },
+    {
+      "id": 12,
+      "locationId": 4,
+      "name": "Bo mong gel",
+      "price": 240000,
+      "duration": "45 phut",
+      "category": "Nail Art"
+    },
+    {
+      "id": 13,
+      "locationId": 5,
+      "name": "Gel phu bong",
+      "price": 170000,
+      "duration": "30 phut",
+      "category": "Nail Care"
+    },
+    {
+      "id": 14,
+      "locationId": 5,
+      "name": "Ve nail custom",
+      "price": 290000,
+      "duration": "65 phut",
+      "category": "Nail Art"
+    },
+    {
+      "id": 15,
+      "locationId": 5,
+      "name": "Combo tai nha",
+      "price": 350000,
+      "duration": "80 phut",
+      "category": "Home Service"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "userId": 2,
+      "locationId": 1,
+      "paymentId": 1,
+      "fullName": "Lan Nguyen",
+      "phoneNumber": "0905000002",
+      "email": "user@example.com",
+      "date": "2026-03-21",
+      "time": "10:00",
+      "serviceIds": [
+        1,
+        2
+      ],
+      "technicians": [
+        "Ky Thuat Vien 1"
+      ],
+      "notes": "Khach muon tone mau hong pastel.",
+      "status": "confirmed",
+      "homeService": false,
+      "totalPrice": 400000,
+      "createdAt": "2026-03-18T02:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "locationId": 3,
+      "paymentId": 2,
+      "fullName": "Mai Tran",
+      "phoneNumber": "0905000003",
+      "email": "mai@example.com",
+      "date": "2026-03-22",
+      "time": "14:00",
+      "serviceIds": [
+        7,
+        8
+      ],
+      "technicians": [
+        "Ky Thuat Vien 2"
+      ],
+      "notes": "Khach dat dich vu tai nha.",
+      "status": "pending",
+      "homeService": true,
+      "totalPrice": 510000,
+      "createdAt": "2026-03-18T03:00:00.000Z"
+    },
+    {
+      "locationId": 1,
+      "fullName": "Lan Nguyen",
+      "email": "user@example.com",
+      "phoneNumber": "0905000002",
+      "date": "2026-03-21",
+      "time": "11:00",
+      "serviceIds": [
+        1
+      ],
+      "technicians": [
+        "Ky Thuat Vien 2"
+      ],
+      "notes": "",
+      "homeService": false,
+      "totalPrice": 150000,
+      "createdAt": "2026-03-20T09:15:35.306Z",
+      "userId": 2,
+      "paymentId": 3,
+      "status": "confirmed",
+      "id": 3
+    },
+    {
+      "locationId": 1,
+      "fullName": "Lan Nguyen",
+      "email": "user@example.com",
+      "phoneNumber": "0905000002",
+      "date": "2026-03-21",
+      "time": "14:00",
+      "serviceIds": [
+        1
+      ],
+      "technicians": [
+        "Ky Thuat Vien 1"
+      ],
+      "notes": "cho t 1 e ghe dep",
+      "homeService": true,
+      "totalPrice": 150000,
+      "createdAt": "2026-03-20T10:59:30.190Z",
+      "userId": 2,
+      "paymentId": 4,
+      "status": "confirmed",
+      "id": 4
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Bo son gel hieu ung ngoc trai",
+      "sku": "PINK-GEL-001",
+      "price": 189000,
+      "stock": 24,
+      "category": "Son mong",
+      "status": "active",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80",
+      "description": "Bo son gel tong hong nude phu hop voi da sang va makeup nhe."
+    },
+    {
+      "id": 2,
+      "name": "Serum duong mong va vien da",
+      "sku": "PINK-CARE-002",
+      "price": 129000,
+      "stock": 40,
+      "category": "Cham soc",
+      "status": "active",
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80",
+      "description": "Tinh chat duong mong giup mong chac khoe va giam bong troc sau khi lam nail."
+    },
+    {
+      "id": 3,
+      "name": "Bo dung cu nail mini tai nha",
+      "sku": "PINK-KIT-003",
+      "price": 259000,
+      "stock": 12,
+      "category": "Dung cu",
+      "status": "draft",
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=80",
+      "description": "Set mini gom kep da, da giua va dung cu co ban de cham soc mong tai nha."
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "appointmentId": 1,
+      "amount": 400000,
+      "method": "qr",
+      "status": "paid",
+      "qrValue": "https://pink-beauty-hub.example/payment/1",
+      "paidAt": "2026-03-18T02:10:00.000Z"
+    },
+    {
+      "id": 2,
+      "appointmentId": 2,
+      "amount": 510000,
+      "method": "qr",
+      "status": "pending",
+      "qrValue": "https://pink-beauty-hub.example/payment/2",
+      "paidAt": null
+    },
+    {
+      "appointmentId": 3,
+      "amount": 150000,
+      "method": "qr",
+      "status": "paid",
+      "qrValue": "https://pink-beauty-hub.example/payment/1773998144459",
+      "paidAt": "2026-03-20T09:15:44.459Z",
+      "id": 3
+    },
+    {
+      "appointmentId": 4,
+      "amount": 150000,
+      "method": "qr",
+      "status": "paid",
+      "qrValue": "https://pink-beauty-hub.example/payment/1774004410627",
+      "paidAt": "2026-03-20T11:00:10.627Z",
+      "id": 4
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "userId": 2,
+      "senderId": 2,
+      "senderName": "Lan Nguyen",
+      "senderRole": "user",
+      "content": "Chao admin, minh muon doi lich hen sang 15:00 ngay 2026-03-24 duoc khong?",
+      "createdAt": "2026-03-23T08:15:00.000Z",
+      "isRead": true,
+      "readAt": "2026-03-23T08:20:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "senderId": 1,
+      "senderName": "Admin User",
+      "senderRole": "admin",
+      "content": "Chao Lan, ban vao muc lich hen cua ban de sua gio. Neu bi trung lich thi nhan lai cho minh.",
+      "createdAt": "2026-03-23T08:22:00.000Z",
+      "isRead": true,
+      "readAt": "2026-03-23T08:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "senderId": 2,
+      "senderName": "Lan Nguyen",
+      "senderRole": "user",
+      "content": "Ok admin, neu can minh se nhan them. Cam on shop.",
+      "createdAt": "2026-03-23T08:35:00.000Z",
+      "isRead": false,
+      "readAt": null
+    }
+  ]
+}

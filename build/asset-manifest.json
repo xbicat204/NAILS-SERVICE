@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/static/css/main.1d9a96c6.css",
+    "main.js": "/static/js/main.dac7b5ae.js",
+    "static/media/banner.jpg": "/static/media/banner.49d9e489e6324ba74d3d.jpg",
+    "static/media/slogan.jpg": "/static/media/slogan.bd7c409dc62fcebff408.jpg",
+    "static/media/logo.jpg": "/static/media/logo.baa56866d4abcefdc478.jpg",
+    "static/media/doingu.jpg": "/static/media/doingu.6564d7197b762ef95bba.jpg",
+    "static/media/dv3.jpg": "/static/media/dv3.a2e63909e822e23e8a8a.jpg",
+    "static/media/dv1.jpg": "/static/media/dv1.96d7c9bf1ba4837de833.jpg",
+    "static/media/dv2.jpg": "/static/media/dv2.004f9d4c3af33ffe77fc.jpg",
+    "static/media/checkin.jpg": "/static/media/checkin.8782e70115ac0c4d72b0.jpg",
+    "static/media/gift.jpg": "/static/media/gift.6706da300d2f0e651154.jpg",
+    "static/media/son.jpg": "/static/media/son.f0c5fa3e72f216c8f85e.jpg",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html",
+    "main.1d9a96c6.css.map": "/static/css/main.1d9a96c6.css.map",
+    "main.dac7b5ae.js.map": "/static/js/main.dac7b5ae.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1d9a96c6.css",
+    "static/js/main.dac7b5ae.js"
+  ]
+}
